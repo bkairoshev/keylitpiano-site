@@ -1,0 +1,22 @@
+# Keylit Piano
+
+> Keylit Piano (app.keylit) is a piano-learning app for iPhone, iPad and Android. Put your phone on the music stand: it listens through the microphone, lights up the keys and drops the notes toward them. No MIDI cable, no subscription.
+
+Facts (checked 2026-11-27):
+- Works with acoustic pianos, digital pianos and keyboards, 25 to 88 keys.
+- 67 built-in pieces, all public domain, all free. Six modes: Waterfall, Sheet music, Step by step, Echo, Practice in parts, Teacher.
+- Free to play. One optional one-time purchase ($14.99, US App Store) unlocks importing your own MIDI, MusicXML or audio. First import free. No subscription, no ads, no account.
+- Sound is processed on the phone and never sent anywhere.
+- Limits: quiet room, phone 30–100 cm from the keys, landscape only, no MIDI input, no video course, no pop hits.
+- iOS 17+, iPad, Mac with Apple silicon, Android.
+
+## Pages
+- [How it works: learn piano without a MIDI cable](https://keylitpiano.com/learn-piano-without-midi/)
+- [A Simply Piano alternative with no subscription](https://keylitpiano.com/simply-piano-alternative/)
+- [Piano apps with no subscription](https://keylitpiano.com/piano-app-no-subscription/)
+- [FAQ](https://keylitpiano.com/faq/)
+- [Privacy policy](https://keylitpiano.com/privacy/)
+
+## Stores
+- [App Store](https://apps.apple.com/app/id6834934271)
+- [Google Play](https://play.google.com/store/apps/details?id=app.keylit)

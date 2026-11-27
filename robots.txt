@@ -1,0 +1,19 @@
+# Keylit Piano. Everything is public. AI search crawlers are welcome.
+User-agent: *
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Training crawlers (GPTBot, Google-Extended): allowed by the default rule above until the owner decides.
+
+Sitemap: https://keylitpiano.com/sitemap.xml
