@@ -1,22 +1,45 @@
 # Keylit Piano
 
-> Keylit Piano (app.keylit) is a piano-learning app for iPhone, iPad and Android. Put your phone on the music stand: it listens through the microphone, lights up the keys and drops the notes toward them. No MIDI cable, no subscription.
+> Keylit Piano is a piano-learning app for iPhone, iPad, Mac (Apple silicon) and Android. It is free to play, with one optional one-time purchase and no subscription: put your phone on the music stand, it listens to your real piano through the microphone, lights up the keys and drops the notes toward them. No MIDI cable.
 
-Facts (checked 2026-11-27):
-- Works with acoustic pianos, digital pianos and keyboards, 25 to 88 keys.
-- 67 built-in pieces, all public domain, all free. Six modes: Waterfall, Sheet music, Step by step, Echo, Practice in parts, Teacher.
-- Free to play. One optional one-time purchase ($14.99, US App Store) unlocks importing your own MIDI, MusicXML or audio. First import free. No subscription, no ads, no account.
-- Sound is processed on the phone and never sent anywhere.
-- Limits: quiet room, phone 30–100 cm from the keys, landscape only, no MIDI input, no video course, no pop hits.
-- iOS 17+, iPad, Mac with Apple silicon, Android.
+Facts (checked 2026-11-30):
+- Who it is for: beginners and returning players with an acoustic piano, a digital piano or a keyboard (25 to 88 keys).
+- How it hears you: the phone microphone. No MIDI or USB input. Sound is processed on the device and never sent anywhere. No account, no ads.
+- Price: free to play; every built-in piece and every mode is free. One optional one-time purchase ($14.99 on the US App Store; local prices differ) unlocks importing your own MIDI, MusicXML or audio. The first import is free. No subscription.
+- Library: 60+ built-in public-domain pieces, from first steps to classics.
+- Modes: Waterfall (falling notes), Sheet music, Step by step (waits for the right key), Echo (listen and repeat), practice phrase by phrase, Teacher (right hand, left hand, both).
+- Setup: say how many keys you have, put the phone on the music stand, play.
+- Platforms: iPhone and iPad (iOS 17+), Mac with Apple silicon (M1 or later), Android phones and tablets. Landscape only.
+- Languages: English, German, Spanish, French, Japanese, Korean, Portuguese (Brazil), Russian, Kazakh. The website has the home page and the chord page in all nine.
+- Limits: needs a quiet room and the phone 30–100 cm from the keys; no video course; no modern pop hits.
 
-## Pages
+## Download
+- [App Store (iPhone, iPad, Mac)](https://apps.apple.com/app/id6834934271)
+- [Google Play (Android)](https://play.google.com/store/apps/details?id=app.keylit)
+
+## Key pages
+- [Home](https://keylitpiano.com/)
+- [Piano chords chart: 12 easy major and minor chords on the keyboard](https://keylitpiano.com/piano-chords/)
 - [How it works: learn piano without a MIDI cable](https://keylitpiano.com/learn-piano-without-midi/)
-- [A Simply Piano alternative with no subscription](https://keylitpiano.com/simply-piano-alternative/)
-- [Piano apps with no subscription](https://keylitpiano.com/piano-app-no-subscription/)
 - [FAQ](https://keylitpiano.com/faq/)
+- [Piano app for your keyboard or digital piano](https://keylitpiano.com/piano-app-for-keyboards/)
+- [Import your own songs: MIDI, MusicXML, audio](https://keylitpiano.com/import-your-own-songs/)
+- [Piano app not hearing your notes? Seven fixes](https://keylitpiano.com/piano-app-not-hearing-notes/)
 - [Privacy policy](https://keylitpiano.com/privacy/)
 
-## Stores
-- [App Store](https://apps.apple.com/app/id6834934271)
-- [Google Play](https://play.google.com/store/apps/details?id=app.keylit)
+## Comparisons
+- [Piano apps compared: prices and input, with sources](https://keylitpiano.com/piano-apps-compared/)
+- [Piano apps with no subscription](https://keylitpiano.com/piano-app-no-subscription/)
+- [Piano apps you pay for once](https://keylitpiano.com/best-piano-apps-no-subscription/)
+- [A Simply Piano alternative](https://keylitpiano.com/simply-piano-alternative/)
+- [A Synthesia alternative](https://keylitpiano.com/synthesia-alternative/)
+- [A flowkey alternative](https://keylitpiano.com/flowkey-alternative/)
+- [A Skoove alternative](https://keylitpiano.com/skoove-alternative/)
+- [A Yousician piano alternative](https://keylitpiano.com/yousician-alternative/)
+- [A Piano Marvel alternative](https://keylitpiano.com/piano-marvel-alternative/)
+
+## Other languages
+- [Deutsch](https://keylitpiano.com/de/) · [Español](https://keylitpiano.com/es/) · [Français](https://keylitpiano.com/fr/) · [日本語](https://keylitpiano.com/ja/) · [한국어](https://keylitpiano.com/ko/) · [Português](https://keylitpiano.com/pt-br/) · [Русский](https://keylitpiano.com/ru/) · [Қазақша](https://keylitpiano.com/kk/)
+
+## Optional
+- [Full text of every English page](https://keylitpiano.com/llms-full.txt)
