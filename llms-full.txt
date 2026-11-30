@@ -7,7 +7,7 @@ Facts (checked 2026-11-30):
 - How it hears you: the phone microphone. No MIDI or USB input. Sound is processed on the device and never sent anywhere. No account, no ads.
 - Price: free to play; every built-in piece and every mode is free. One optional one-time purchase ($14.99 on the US App Store; local prices differ) unlocks importing your own MIDI, MusicXML or audio. The first import is free. No subscription.
 - Library: 60+ built-in public-domain pieces, from first steps to classics.
-- Modes: Waterfall (falling notes), Sheet music, Step by step (waits for the right key), Echo (listen and repeat), practice phrase by phrase, Teacher (right hand, left hand, both).
+- Modes: Waterfall (falling notes), Sheet music (notes on the staff, key lit under each one), Teacher (right hand, left hand, both).
 - Setup: say how many keys you have, put the phone on the music stand, play.
 - Platforms: iPhone and iPad (iOS 17+), Mac with Apple silicon (M1 or later), Android phones and tablets. Landscape only.
 - Languages: English, German, Spanish, French, Japanese, Korean, Portuguese (Brazil), Russian, Kazakh. The website has the home page and the chord page in all nine.
@@ -83,12 +83,6 @@ Play the song on your piano, or play a recording of it. Keylit Piano turns the s
 Notes fall in time onto the keys.
 #### Sheet music
 Learn to read notes, with the key lit under each one.
-#### Step by step
-The app waits until you play the right key.
-#### Echo
-Listen and repeat.
-#### Practice in parts
-Learn phrase by phrase, with repeats.
 #### Teacher
 Learn in sections: right hand, left hand, both.
 Pieces with fingering show finger numbers on the notes.
@@ -179,7 +173,7 @@ Yes. Keylit Piano and Synthesia both list one-time prices. Their prices unlock d
 What does Keylit Piano's purchase unlock?
 Importing your own music: MIDI, MusicXML or an audio recording. Every built-in piece and every mode is free. Your first import is free.
 Is Keylit Piano free?
-Yes to play: 60+ pieces, six modes, no ads, no account, no trial. The only purchase is optional.
+Yes to play: 60+ pieces, three modes, no ads, no account, no trial. The only purchase is optional.
 Piano apps with no subscription All apps compared Synthesia alternative All questions
 Updated 2026-11-30 · facts about other apps checked 2026-11-27 from the sources named
 
@@ -242,7 +236,7 @@ More than 60, all public domain: kids' songs, folk tunes, holiday music, Beethov
 Does it have pop songs?
 No. You can import your own.
 What are the practice modes?
-Waterfall, Sheet music, Step by step, Echo, Practice in parts and Teacher.
+Waterfall, Sheet music and Teacher.
 Can I fix mistakes in an imported song?
 Yes, in the built-in editor.
 Does it teach sheet music?
@@ -295,7 +289,7 @@ Yes, per flowkey's help page: its note recognition can detect acoustic pianos th
 Does flowkey have a free tier?
 The App Store listing says a limited selection of beginner lessons and classical songs is free, and the yearly plan has 7 free days.
 Is Keylit Piano a course like flowkey?
-No. It has six practice modes and more than 60 pieces but no video lessons.
+No. It has three practice modes and more than 60 pieces but no video lessons.
 Can I use both?
 Yes. Some people take lessons in a course app and use Keylit Piano to practise public-domain pieces on the same piano.
 All apps compared Simply Piano alternative Piano apps with no subscription All questions
@@ -313,7 +307,7 @@ Keylit Piano can import your own music: a MIDI file, a MusicXML file or an audio
 - Pick a MIDI file, a MusicXML file or an audio recording.
 - Keylit Piano turns it into notes and adds it to your library.
 - Fix any note in the built-in editor.
-- Play it in any of the six modes.
+- Play it in any of the three modes.
 ### What to expect from audio
 An audio recording becomes notes by detection, so some notes may be wrong, especially in dense music. That is why the editor exists. We do not promise a perfect result.
 ### What it costs
@@ -460,7 +454,7 @@ A piano app that listens through the microphone misses notes mostly because of r
 - Play at a normal volume. On a digital piano or keyboard, raise the speaker volume. If you play through headphones, the phone cannot hear you at all.
 - Check the tuning. flowkey's help says its microphone detection expects standard tuning (A = 440 Hz), and that opening the lid of an acoustic piano helps ( flowkey help ). An out-of-tune upright is hard for any app.
 - Tell the app the right number of keys (Keylit Piano: 25 to 88). A wrong size shifts which key lights up.
-- Use the slow modes. In Keylit Piano, Step by step waits for the right key and Practice in parts loops one measure, so a missed note does not end the session.
+- Use Sheet music. In Keylit Piano, Sheet music waits for each note and lights up its key, so a missed note does not end the session.
 - Simplify the music. Keylit Piano is built around melodies. Chords are supported, but we do not promise that every note is heard.
 ### When a MIDI cable is better
 A MIDI connection sends exactly which key you pressed, so it is the most exact link and does not care about noise. If you own a digital piano with USB or Bluetooth MIDI and you want every chord counted, use an app with MIDI input, such as Synthesia . Keylit Piano has no MIDI input: the microphone is the only way in. That is the trade: no cable, no adapter, but you need a calm room.
@@ -494,7 +488,7 @@ Feature Keylit Piano Simply Piano Yousician flowkey Skoove Piano Marvel Synthesi
 Yearly price None. $14.99 once for import $119.99 (other prices listed) $119.99 Premium; $159.99–$179.99 Plus $119.99 Classic; $149.99 Premium $149.99 $129.99 None
 Billing One time, import only Subscription Subscription Subscription Subscription; lifetime on request Subscription One time: $29 key; iOS $7.99 (2026-11-03)
 Hears you via Microphone Microphone (MIDI optional) Microphone Microphone or MIDI Microphone or MIDI MIDI; mic on iOS (2026-11-03) MIDI
-Free part All 60+ pieces, 6 modes 2 courses Free trial offered A limited selection; 7 days on yearly Basic lessons; 7-day trial Level 1 20+ songs
+Free part All 60+ pieces, 3 modes 2 courses Free trial offered A limited selection; 7 days on yearly Basic lessons; 7-day trial Level 1 20+ songs
 Guided course No Yes Yes Yes, with video Yes Yes Not checked
 Sources, all checked 2026-11-27 unless marked: Keylit Piano — App Store . Simply Piano — App Store (several different prices are listed for the same term; we show the one we saw most). Yousician — App Store . flowkey — App Store and plans . Skoove — pricing . Piano Marvel — pricing and Android beta page . Synthesia — unlock page and App Store . Cross-check: ArtMaster price roundup (July 2026, written by the maker of a competing app). Prices change by country; the 2026-11-03 items come from our earlier notes.
 ### What the table shows
@@ -599,7 +593,7 @@ Price Free to play. $14.99 once, only for importing your own music $17.99 per mo
 Billing One time, only for import Subscription
 How it hears you Microphone only MIDI is the main input; microphone on iOS only, Android in beta (our 2026-11-03 notes)
 Platforms iPhone, iPad, Mac with Apple silicon, Android Not checked in full; see its support pages
-Free tier All 60+ pieces and 6 modes Level 1; 150+ songs in our notes
+Free tier All 60+ pieces and 3 modes Level 1; 150+ songs in our notes
 Guided course No Yes, with sight-reading tests
 Account needed No Not checked (its billing pages ask you to create one)
 Sources: Keylit Piano — App Store and Google Play , checked 2026-11-27. Piano Marvel — pianomarvel.com/en/pricing (checked 2026-11-27), Android beta support page , and ArtMaster price roundup (July 2026; ArtMaster owns a competing app). The microphone and platform notes date from 2026-11-03 and may have changed.
@@ -729,7 +723,7 @@ You want a structured course with video lessons and a big library of songs, and 
 - No public ratings yet.
 ### FAQ
 Is Keylit Piano a full course?
-No. It has six practice modes (Waterfall, Sheet music, Step by step, Echo, Practice in parts, Teacher) and more than 60 pieces, but no video lessons.
+No. It has three practice modes (Waterfall, Sheet music, Teacher) and more than 60 pieces, but no video lessons.
 Does it have pop songs?
 No. The 60+ built-in pieces are public domain. You can import your own music.
 Can I import songs?
@@ -753,7 +747,7 @@ Keylit Piano and Skoove, checked 2026-11-27
 Feature Keylit Piano Skoove
 Price Free to play. $14.99 once, only for importing your own music $29.99 per month; $59.99 every 3 months; $149.99 every 12 months (website)
 Billing One time, only for import Subscription. A lifetime plan exists; price on request from support
-Free tier All 60+ pieces and 6 modes Skoove Basic: selected lessons; 7-day free trial for Premium
+Free tier All 60+ pieces and 3 modes Skoove Basic: selected lessons; 7-day free trial for Premium
 How it hears you Microphone only Microphone, USB MIDI or Bluetooth MIDI
 Guided course No Yes, step-by-step lessons
 Library 60+ public-domain pieces Songs and lessons (size not checked)
@@ -782,7 +776,7 @@ Its pricing page offers a 7-day free trial of Premium, plus a free Basic tier wi
 Does Skoove have a lifetime plan?
 Its pricing page says yes, with the price available from support. We did not get a price.
 Does Keylit Piano teach lessons like Skoove?
-No. It is a practice tool with six modes and more than 60 pieces, not a lesson course.
+No. It is a practice tool with three modes and more than 60 pieces, not a lesson course.
 All apps compared flowkey alternative Piano apps with no subscription All questions
 Updated 2026-11-30 · facts about other apps checked 2026-11-27 from the sources named
 
@@ -803,7 +797,7 @@ Billing One time, only for import One time. Its site: “NOT a subscription”, 
 How it hears you Microphone. No MIDI input MIDI. No microphone input in the store listings we checked (2026-11-03)
 Platforms iPhone, iPad, Mac with Apple silicon, Android PC, Mac, iPad and Android with a website key
 Library 60+ public-domain pieces, all free 150+ included songs; 20+ free, plus any MIDI file you find
-Teaching Six practice modes, no video lessons Falling notes and practice tools; video lessons not checked
+Teaching Three practice modes, no video lessons Falling notes and practice tools; video lessons not checked
 Account needed No Not checked
 Sources: Keylit Piano — App Store and Google Play , checked 2026-11-27. Synthesia — synthesia.app/unlock and App Store , checked 2026-11-27; the iOS price and the microphone point come from our 2026-11-03 notes and may have changed.
 ### Who Synthesia fits
@@ -840,7 +834,7 @@ URL: https://keylitpiano.com/yousician-alternative/
 
 Keylit Piano / Compare
 ## A Yousician piano alternative, no subscription
-Yousician (Piano) is a gamified course with subscription tiers. Keylit Piano is a free practice app: all 60+ pieces and all six modes are free, and one optional purchase unlocks importing your own music.
+Yousician (Piano) is a gamified course with subscription tiers. Keylit Piano is a free practice app: all 60+ pieces and all three modes are free, and one optional purchase unlocks importing your own music.
 We make Keylit Piano , so weigh our words accordingly. Every fact about another app below has a source and a check date.
 ### The short comparison
 Keylit Piano and Yousician, checked 2026-11-27
@@ -872,7 +866,7 @@ The US App Store listing shows Premium at $19.99 per month or $119.99 per year, 
 Is there a Yousician free version?
 Its listing offers a free trial. We did not check what the free tier includes.
 Is Keylit Piano a course?
-No. It has no lessons or scoring course. It has six practice modes and 60+ free pieces.
+No. It has no lessons or scoring course. It has three practice modes and 60+ free pieces.
 Does Keylit Piano need a subscription?
 No. There is no subscription and no trial. One optional purchase unlocks importing your own music.
 All apps compared Simply Piano alternative Piano apps with no subscription All questions

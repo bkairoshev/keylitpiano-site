@@ -7,7 +7,7 @@ Facts (checked 2026-11-30):
 - How it hears you: the phone microphone. No MIDI or USB input. Sound is processed on the device and never sent anywhere. No account, no ads.
 - Price: free to play; every built-in piece and every mode is free. One optional one-time purchase ($14.99 on the US App Store; local prices differ) unlocks importing your own MIDI, MusicXML or audio. The first import is free. No subscription.
 - Library: 60+ built-in public-domain pieces, from first steps to classics.
-- Modes: Waterfall (falling notes), Sheet music, Step by step (waits for the right key), Echo (listen and repeat), practice phrase by phrase, Teacher (right hand, left hand, both).
+- Modes: Waterfall (falling notes), Sheet music (notes on the staff, key lit under each one), Teacher (right hand, left hand, both).
 - Setup: say how many keys you have, put the phone on the music stand, play.
 - Platforms: iPhone and iPad (iOS 17+), Mac with Apple silicon (M1 or later), Android phones and tablets. Landscape only.
 - Languages: English, German, Spanish, French, Japanese, Korean, Portuguese (Brazil), Russian, Kazakh. The website has the home page and the chord page in all nine.
