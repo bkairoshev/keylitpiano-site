@@ -59,4 +59,12 @@
     const key = e.target.closest('.w, .b'); if (!key) return;
     key.classList.add('tap'); clearTimeout(key._t); key._t = setTimeout(() => key.classList.remove('tap'), 240);
   }));
+  document.querySelectorAll('[data-video]').forEach((box) => box.querySelector('button').addEventListener('click', () => {
+    const frame = document.createElement('iframe');
+    frame.src = `https://www.youtube-nocookie.com/embed/${box.dataset.video}?autoplay=1`;
+    frame.title = box.dataset.title;
+    frame.allow = 'autoplay; encrypted-media; picture-in-picture';
+    frame.allowFullscreen = true;
+    box.replaceChildren(frame);
+  }, { once: true }));
 })();

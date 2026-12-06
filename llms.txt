@@ -2,10 +2,10 @@
 
 > Keylit Piano is a piano-learning app for iPhone, iPad, Mac (Apple silicon) and Android. It is free to play, with one optional one-time purchase and no subscription: put your phone on the music stand, it listens to your real piano through the microphone, lights up the keys and drops the notes toward them. No MIDI cable.
 
-Facts (checked 2026-11-30):
+Facts (checked 2026-12-05):
 - Who it is for: beginners and returning players with an acoustic piano, a digital piano or a keyboard (25 to 88 keys).
 - How it hears you: the phone microphone. No MIDI or USB input. Sound is processed on the device and never sent anywhere. No account, no ads.
-- Price: free to play; every built-in piece and every mode is free. One optional one-time purchase ($14.99 on the US App Store; local prices differ) unlocks importing your own MIDI, MusicXML or audio. The first import is free. No subscription.
+- Price: free to play; all built-in pieces are free, with Waterfall and Sheet music on each. Teacher is free on 6 pieces. One optional one-time purchase ($14.99 on the US App Store; local prices differ) opens Teacher on every piece, themes and importing your own MIDI, MusicXML or audio. The first import is free. No subscription.
 - Library: 60+ built-in public-domain pieces, from first steps to classics.
 - Modes: Waterfall (falling notes), Sheet music (notes on the staff, key lit under each one), Teacher (right hand, left hand, both).
 - Setup: say how many keys you have, put the phone on the music stand, play.
