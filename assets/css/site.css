@@ -434,3 +434,10 @@ html:lang(ja) .stage h1, html:lang(ko) .stage h1 { max-width: 11em; font-size: c
 .video__title { font-size: clamp(20px, 3vw, 28px); font-weight: 600; }
 .more-songs { margin-top: 56px; }
 .more-songs ul { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 10px; }
+.btn--icon { width: 44px; height: 44px; padding: 0; flex: none; font-size: 16px; line-height: 1; }
+.btn--icon:active { transform: none; }
+.chords-page .table--pieces table { table-layout: fixed; min-width: 560px; width: 100%; }
+.table--pieces .col-play { width: 76px; padding-top: 10px; padding-bottom: 10px; vertical-align: middle; }
+.table--pieces tbody th, .table--pieces tbody td { vertical-align: middle; overflow-wrap: anywhere; }
+.table--pieces tbody tr { height: 68px; }
+.score-credit { margin-top: 12px; color: #6b6264; font-size: 14px; }
