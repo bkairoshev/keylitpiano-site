@@ -359,6 +359,8 @@ Asus4
 A
 Loading the sheet music…
 You can practise this accompaniment in Keylit Piano.
+### More accompaniments
+- Snowman piano chords
 
 ---
 
@@ -862,6 +864,36 @@ Does Keylit Piano teach lessons like Skoove?
 No. It is a practice tool with three modes and more than 60 pieces, not a lesson course.
 All apps compared flowkey alternative Piano apps with no subscription All questions
 Updated 2026-12-05 · facts about other apps checked 2026-11-27 from the sources named
+
+---
+
+# Sia – Snowman Piano Chords: Accompaniment
+URL: https://keylitpiano.com/snowman-piano-chords/
+
+Keylit Piano / Sia – Snowman piano chords
+## Sia – Snowman piano chords
+6/8 · ♩ = 107.14
+Sheet music for both hands, a sound to hear and the MIDI file. Press a chord to hear its keys.
+Listen to the accompaniment
+Download MIDI
+C#
+D#m
+D#m/A#
+G#
+G#7/D#
+C#/G#
+A#m
+A#m/F
+F
+F7
+F#
+D#m/F#
+G#7
+F#/A#
+Loading the sheet music…
+You can practise this accompaniment in Keylit Piano.
+### More accompaniments
+- Last Christmas piano chords
 
 ---
 
