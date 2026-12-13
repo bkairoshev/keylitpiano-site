@@ -781,7 +781,7 @@ account or other apps). No song titles, audio, file names, e-mail or other free 
 count how many people reach each step. They are processed on our behalf by TelemetryDeck (TelemetryDeck GmbH, Germany),
 which does not store IP addresses. You can switch this off at any time in Settings → «Anonymous statistics»; then
 nothing is sent. Uninstalling the app removes the identifier.
-Purchases. In-app purchases are handled by the Apple App Store, Google Play or RuStore under their own privacy policies.
+Purchases. In-app purchases are handled by the Apple App Store or Google Play under their own privacy policies.
 Keylit Piano receives only the purchase status, never your payment details.
 E-mail. Keylit Piano does not ask for or read your e-mail address. If you write to us (Settings → feedback, or the contact
 address below) or leave an e-mail address in a form we link to, we receive that address and what you wrote. We use it only to
@@ -816,7 +816,7 @@ Contact. support@ait-labs.kz
 передаются. Мы используем сигналы только чтобы считать, сколько людей доходит до каждого шага. Сигналы обрабатывает по нашему
 поручению TelemetryDeck (TelemetryDeck GmbH, Германия); IP-адреса он не хранит. Отключить можно в любой момент: Настройки →
 «Анонимная статистика», тогда ничего не отправляется. Удаление приложения удаляет идентификатор.
-Покупки. Покупки в приложении обрабатывают Apple App Store, Google Play или RuStore по своим политикам конфиденциальности.
+Покупки. Покупки в приложении обрабатывают Apple App Store или Google Play по своим политикам конфиденциальности.
 Keylit Piano получает только статус покупки, но не платёжные данные.
 Электронная почта. Keylit Piano не запрашивает и не читает ваш адрес e-mail. Если вы напишете нам (Настройки → обратная связь
 или адрес в разделе «Контакт») или оставите e-mail в форме, на которую мы ведём ссылку, мы получим этот адрес и ваш текст.
