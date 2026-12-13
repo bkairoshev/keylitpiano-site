@@ -1,0 +1,40 @@
+@font-face {
+  font-family: 'Rubik Cyrillic'; src: url(/assets/fonts/rubik-cyrillic.woff2) format('woff2');
+  font-weight: 300 900; font-display: swap; unicode-range: U+0400-052F,U+2116;
+}
+.keylit {
+  --blue: #223bbc; --blue-dark: #172b91; --lemon: #ffdc56; --ink: #f5f4ee; --paper: #fdfbf5;
+  --text: #20211f; --dim: #51554e; --line: #c6c9be; --lamp: var(--lemon); --lamp-ink: #293ea3;
+  --s2: #e5e6dc; --gut: clamp(22px,5.1vw,94px); --wrap: 1480px;
+  --font: 'Rubik Cyrillic',Rubik,system-ui,sans-serif;
+  color-scheme: light; background: var(--ink); font-family: var(--font);
+}
+.keylit [hidden] {display:none!important}
+.keylit .top {height:72px;padding-inline:var(--gut);background:var(--blue);color:#fff;box-shadow:none}
+.keylit .top.solid {background:var(--ink);color:var(--text);box-shadow:0 1px var(--line);backdrop-filter:none}
+.keylit .brand {letter-spacing:-.045em;font-size:21px}
+.keylit .brand img {width:34px;height:34px;flex:none;border-radius:7px}
+.keylit .nav {gap:clamp(14px,2vw,32px);font-size:14px}
+.keylit .lang summary {color:inherit;box-shadow:0 0 0 1px currentColor;border-radius:3px;font-size:12px}
+.keylit .top .btn {border-radius:3px;background:#fffdf0;color:#1a2470;min-height:40px;height:auto;padding:9px 18px;font-size:14px;line-height:1.15}
+.keylit .solid .btn {background:var(--blue);color:white}
+.keylit .menu__panel,.keylit .lang__panel {background:var(--paper);color:var(--text)}
+.keylit .foot {background:#181d24;color:#f3f4ec}
+.keylit .foot__brand span,.keylit .foot__meta,.keylit .foot__langs {color:#bfc5cc}
+.keylit .foot__nav a,.keylit .foot__langs a {color:#dbe1e5}
+.keylit .foot__nav a:hover,.keylit .foot__langs a:hover {color:#fff}
+.keylit .foot__nav a:focus-visible {outline-color:#ffdc56}
+@media(max-width:700px){
+  .keylit {--gut:clamp(18px,5vw,32px)}
+  .keylit .top {height:57px;gap:7px}
+  .keylit .brand {gap:6px;font-size:16px;padding-right:0}
+  .keylit .brand img {width:28px;height:28px;border-radius:6px}
+  .keylit .menu summary {width:32px}
+  .keylit .top .btn {font-size:11px;min-height:34px;padding:6px 9px;white-space:normal;text-align:center}
+}
+@media(max-width:375px){.keylit .brand-product {display:none}.keylit .top {gap:5px}}
+@media(min-width:921px) and (max-width:1180px) {
+  .keylit .nav {display:none}
+  .keylit .menu {display:block}
+  .keylit .top {gap:10px}
+}

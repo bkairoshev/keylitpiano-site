@@ -441,3 +441,22 @@ html:lang(ja) .stage h1, html:lang(ko) .stage h1 { max-width: 11em; font-size: c
 .table--pieces tbody th, .table--pieces tbody td { vertical-align: middle; overflow-wrap: anywhere; }
 .table--pieces tbody tr { height: 68px; }
 .score-credit { margin-top: 12px; color: #6b6264; font-size: 14px; }
+
+@media (max-width: 1120px) {
+ .nav {display:none}
+ .menu {display:block}
+ .top {gap:10px}
+}
+@media (max-width: 540px) {
+ .top {gap:5px;padding-inline:12px}
+ .top .brand {padding-right:0;font-size:15px;gap:6px}
+ .top .btn {font-size:12px;padding:6px 10px;text-align:center;min-width:0;white-space:normal}
+ .menu summary {width:32px}
+ .stage {grid-template-columns:minmax(0,1fr);max-height:none}
+ .stage h1 {font-size:clamp(32px,10vw,44px)}
+ .stage__copy {overflow-wrap:anywhere}
+ .receipt__paid dd {font-size:17px;white-space:normal}
+ .receipt dt {min-width:0}
+ main {overflow-x:clip}
+}
+@media (max-width:375px) { .top .brand span {display:none} .top .brand {min-width:30px} }
