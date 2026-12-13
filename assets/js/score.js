@@ -13,8 +13,10 @@
   });
 
   const render = async () => {
-    await loadLibrary();
-    const musicXml = await (await fetch(container.dataset.score)).text();
+    const [musicXml] = await Promise.all([
+      fetch(container.dataset.score).then(response => response.text()),
+      loadLibrary(),
+    ]);
     container.textContent = '';
     const display = new opensheetmusicdisplay.OpenSheetMusicDisplay(container, {
       autoResize: false, backend: 'svg', drawTitle: false, drawComposer: false, drawPartNames: false, drawMeasureNumbers: false, autoBeam: true,
@@ -33,5 +35,10 @@
     });
   };
 
-  render().catch(() => { container.hidden = true; });
+  const observer = new IntersectionObserver(([entry]) => {
+    if (!entry.isIntersecting) return;
+    observer.disconnect();
+    render().catch(() => { container.hidden = true; });
+  });
+  observer.observe(container);
 })();

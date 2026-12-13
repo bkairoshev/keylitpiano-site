@@ -38,3 +38,9 @@
   .keylit .menu {display:block}
   .keylit .top {gap:10px}
 }
+.keylit .availability {max-width:54ch;margin:18px 0;font:400 14px/1.45 var(--font);letter-spacing:normal;border-inline-start:3px solid var(--blue);padding-inline-start:13px}
+.keylit .availability b,.keylit .preview-tag {display:block;font:600 12px/1.4 var(--font);letter-spacing:.07em;text-transform:uppercase;color:var(--blue);margin-bottom:5px}
+.keylit :is(.cover,.encore,.night) .availability {border-color:var(--lemon);color:#fff}
+.keylit :is(.cover,.encore,.night) .availability b {color:var(--lemon)}
+.keylit .offer .availability {margin-top:0}
+.keylit .encore .availability {margin-top:12px}

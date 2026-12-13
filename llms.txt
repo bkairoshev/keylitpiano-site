@@ -1,19 +1,22 @@
 # Keylit Piano
 
+> Preview · 1.1.5. These features and terms apply to the upcoming release. Check the store listing as it may still offer an earlier version.
+
 > Keylit Piano is a piano-learning app for iPhone, iPad, Mac (Apple silicon) and Android. It is free to play, with one optional one-time purchase and no subscription: put your phone on the music stand, it listens to your real piano through the microphone, lights up the keys and drops the notes toward them. No MIDI cable.
 
-App features below refer to version 1.1.4. Check your store for the current local price.
-
-- [Preview of the upcoming 1.1.5 update](https://keylitpiano.com/whats-new/)
+Facts (checked 2026-12-13):
 - Who it is for: beginners and returning players with an acoustic piano, a digital piano or a keyboard (25 to 88 keys).
-- How it hears you: the phone microphone. No MIDI or USB input. Sound is processed on the device and never sent anywhere. No account, no ads.
-- Price: free to play; all built-in pieces are free, with Waterfall and Sheet music on each. Teacher is free on 6 pieces. One optional one-time purchase opens Teacher on every piece, themes and importing your own MIDI, MusicXML or audio. The first import is free. No subscription.
+- 1.1.5 preview · Input: the device microphone or the on-screen keyboard. No MIDI or USB input. During practice, Keylit processes sound on your device without saving it. Tapping Record creates a temporary recording for transcription. The app deletes it when the import ends or you cancel. Keylit never uploads your audio.
+- 1.1.5 preview · Import: load a notes file, choose audio or video of solo piano, or record yourself. Check pitch, duration, fingering and timing in the score editor. Export the score as PDF, MusicXML or MIDI.
+- 1.1.5 preview · Practice on imported files: the free opening follows the musical sections of the piece. Listen to and edit the whole score. The same musical boundary applies to free practice, printing and supported exports. The free recording limit applies per take, only to Record in the app.
+- 1.1.5 preview · Price: Waterfall and Sheet music are free on every library piece. Teacher is free on six pieces. Listen to each import in full. Practise and export the opening for free. Record up to 20 seconds per take in the app, then practise and export the whole take. One purchase lets you record longer takes, practise and export imported pieces in full, and use Teacher on every piece. Local prices vary. No subscription.
 - Library: 60+ built-in public-domain pieces, from first steps to classics.
-- Modes: Waterfall (falling notes), Sheet music (notes on the staff, key lit under each one), Teacher (right hand, left hand, both).
+- 1.1.5 preview · Modes: follow falling notes, read the score or learn a phrase with Teacher. Return to the passage suggested for today and compare your last two attempts.
 - Setup: say how many keys you have, put the phone on the music stand, play.
-- Platforms: iPhone and iPad (iOS 17+), Mac with Apple silicon (M1 or later), Android phones and tablets. Landscape only.
-- Languages: English, German, Spanish, French, Japanese, Korean, Portuguese (Brazil), Russian, Kazakh. The website has the home page and the chord page in all nine.
-- Limits: needs a quiet room and the phone 30–100 cm from the keys; no video course; no modern pop hits.
+- Platforms: iPhone and iPad (iOS 17+), Mac with Apple silicon (M1 or later), Android phones and tablets. Portrait and landscape are supported.
+- Languages: English, German, Spanish, French, Japanese, Korean, Portuguese (Brazil), Russian and Kazakh. The home page, release notes, chord chart and song accompaniments are available in all nine.
+- Practice tips: place the phone 30–100 cm from the keys in a quiet room. Start with the first four notes of Beethoven's Ode to Joy (E E F G) in the free Teacher lesson. A microphone can miss notes in chords.
+- The app offers guided practice without a video course. The website's accompaniments are separate from the built-in library.
 
 ## Download
 - [App Store (iPhone, iPad, Mac)](https://apps.apple.com/app/id6834934271)
@@ -21,11 +24,15 @@ App features below refer to version 1.1.4. Check your store for the current loca
 
 ## Key pages
 - [Home](https://keylitpiano.com/)
-- [Piano chords chart: 12 easy major and minor chords on the keyboard](https://keylitpiano.com/piano-chords/)
+- [What’s new in Keylit Piano 1.1.5](https://keylitpiano.com/whats-new/)
+- [24 major and minor piano chords with keyboard diagrams and sound](https://keylitpiano.com/piano-chords/)
+- [Piano chord progressions](https://keylitpiano.com/piano-chords/progressions/)
+- [Wham! – Last Christmas piano accompaniment](https://keylitpiano.com/last-christmas-piano-chords/)
+- [Sia – Snowman piano accompaniment](https://keylitpiano.com/snowman-piano-chords/)
 - [How it works: learn piano without a MIDI cable](https://keylitpiano.com/learn-piano-without-midi/)
 - [FAQ](https://keylitpiano.com/faq/)
 - [Piano app for your keyboard or digital piano](https://keylitpiano.com/piano-app-for-keyboards/)
-- [Import your own songs: MIDI, MusicXML, audio](https://keylitpiano.com/import-your-own-songs/)
+- [Turn a recording into sheet music](https://keylitpiano.com/import-your-own-songs/)
 - [Piano app not hearing your notes? Seven fixes](https://keylitpiano.com/piano-app-not-hearing-notes/)
 - [Privacy policy](https://keylitpiano.com/privacy/)
 

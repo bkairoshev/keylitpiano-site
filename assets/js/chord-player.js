@@ -3,24 +3,29 @@
   const CHORD_SECONDS = 2.5;
   const RELEASE_SECONDS = 0.35;
   let context = null;
-  let samples = null;
+  const samples = new Map();
   let stopSequence = null;
   const sequenceCache = new Map();
 
   const nearestRoot = (midiKey) => SAMPLE_ROOTS.reduce((best, root) => (Math.abs(root - midiKey) < Math.abs(best - midiKey) ? root : best));
 
-  const loadSamples = () => {
-    samples = samples || Promise.all(SAMPLE_ROOTS.map(async (root) => {
-      const response = await fetch(`/assets/audio/piano/${root}.m4a`);
-      return [root, await context.decodeAudioData(await response.arrayBuffer())];
-    })).then((pairs) => new Map(pairs));
-    return samples;
+  const loadSamples = async (keys, audio) => {
+    const roots = new Set(keys.map(nearestRoot));
+    const pairs = await Promise.all([...roots].map(async root => {
+      if (!samples.has(root)) samples.set(root, fetch(`/assets/audio/piano/${root}.m4a`)
+        .then(response => response.arrayBuffer())
+        .then(bytes => audio.decodeAudioData(bytes))
+        .catch(error => { samples.delete(root); throw error; }));
+      return [root, await samples.get(root)];
+    }));
+    return new Map(pairs);
   };
 
   const startContext = async () => {
     context = context || new (window.AudioContext || window.webkitAudioContext)();
-    await context.resume();
-    return loadSamples();
+    const audio = context;
+    await audio.resume();
+    return audio;
   };
 
   const playNote = (loaded, midiKey, startTime, gainScale, seconds) => {
@@ -52,37 +57,57 @@
       if (sameButton) return;
     }
     button.dataset.busy = '1';
-    const [text, loaded] = await Promise.all([sequenceText(button), startContext()]);
-    delete button.dataset.busy;
-    const playingContext = context;
+    const [text, playingContext] = await Promise.all([sequenceText(button), startContext()]);
+    const notes = text.trim().split(';').map(entry => {
+      const [beat, beats, keys] = entry.split(':');
+      return {beat:Number(beat), beats:Number(beats), keys:keys.split('.').map(Number)};
+    });
+    const loaded = await loadSamples(notes.flatMap(note => note.keys), playingContext);
+    if (playingContext !== context) return;
     const secondsPerBeat = 60 / Number(button.dataset.bpm);
     const origin = context.currentTime + 0.05;
     let endSeconds = 0;
-    text.trim().split(';').forEach((entry) => {
-      const [beat, beats, keys] = entry.split(':');
-      const keyList = keys.split('.').map(Number);
-      const seconds = Number(beats) * secondsPerBeat;
-      const startSeconds = Number(beat) * secondsPerBeat;
+    notes.forEach(({beat, beats, keys}) => {
+      const seconds = beats * secondsPerBeat;
+      const startSeconds = beat * secondsPerBeat;
       endSeconds = Math.max(endSeconds, startSeconds + seconds);
-      keyList.forEach((key) => playNote(loaded, key, origin + startSeconds, 0.9 / Math.sqrt(keyList.length), seconds));
+      keys.forEach((key) => playNote(loaded, key, origin + startSeconds, 0.9 / Math.sqrt(keys.length), seconds));
     });
-    const finish = () => { clearTimeout(timer); button.textContent = button.dataset.label; stopSequence = null; };
+    const finish = () => { clearTimeout(timer); button.setAttribute('aria-pressed','false'); button.textContent = button.dataset.label; stopSequence = null; };
     const timer = setTimeout(finish, (endSeconds + RELEASE_SECONDS) * 1000);
+    button.setAttribute('aria-pressed','true');
     button.textContent = button.dataset.stop || 'Stop';
-    stopSequence = () => { playingContext.close(); context = null; samples = null; finish(); };
+    stopSequence = () => { playingContext.close(); context = null; finish(); };
     stopSequence.button = button;
   };
 
+  // Cancel even a pending piano preview when the viewer opens the video.
+  document.querySelector('.video__start')?.addEventListener('click', () => {
+    if (stopSequence) stopSequence();
+    else if (context) { context.close(); context = null; }
+  });
+
   document.addEventListener('click', async (event) => {
+    const preview = event.target.closest('[data-preview-chord]');
+    if (preview) {
+      const button = document.querySelector(`${preview.hash} [data-play]`);
+      if (button) { event.preventDefault(); button.click(); }
+      return;
+    }
     const sequenceButton = event.target.closest('[data-sequence],[data-sequence-url]');
     if (sequenceButton) {
-      if (!sequenceButton.dataset.busy) playSequence(sequenceButton);
+      if (!sequenceButton.dataset.busy) {
+        try { await playSequence(sequenceButton); }
+        finally { delete sequenceButton.dataset.busy; }
+      }
       return;
     }
     const button = event.target.closest('[data-play]');
     if (!button) return;
     const keys = button.dataset.play.split(',').map(Number);
-    const loaded = await startContext();
+    const audio = await startContext();
+    const loaded = await loadSamples(keys, audio);
+    if (audio !== context) return;
     keys.forEach((key) => playNote(loaded, key, context.currentTime, 0.9 / Math.sqrt(keys.length), CHORD_SECONDS));
     button.classList.add('is-playing');
     setTimeout(() => button.classList.remove('is-playing'), 700);

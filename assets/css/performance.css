@@ -1,0 +1,99 @@
+.home .poster-copy, .home .lesson-story, .home .repertoire > .wrap,
+.home .offer, .home .answers, .home .encore-copy, .home .piano-caption, .home .foot {
+  position:relative;z-index:2;
+}
+.home .instrument {padding-bottom:0}
+/* Feather the page colour into the flying keys around each reading area. */
+.home .repertoire {--veil:rgb(228 231 220 / .92)}
+.home .answers h2 {align-self:start}
+.has-flight :is(.film-intro h2,.chapter-copy,.repertoire h2,.repertoire h3,.repertoire article>p,
+  .text-link,.offer>div,.answers h2,.answers>div) {
+  --wash:var(--veil,rgb(245 244 238 / .92));
+  background-color:var(--wash);
+  box-shadow:0 0 22px 14px var(--wash);
+}
+.home :is(.poster-copy,.encore-copy,.piano-caption)::before {transition:opacity .3s}
+.home .encore:has(.airborne) :is(.encore-copy,.piano-caption)::before {opacity:.82}
+.ribbon-poster {filter:drop-shadow(5px 13px 8px rgb(8 16 63 / .28))}
+.encore .encore-copy {padding-bottom:clamp(40px,6vw,90px)}
+.piano-caption {display:flex;align-items:end;justify-content:space-between;gap:18px;padding-block:13px;border-top:1px solid #8798e4}
+.piano-caption small {display:block;font:500 10px/1.5 ui-monospace,monospace;letter-spacing:.03em;color:#d7e1ff}
+.piano-caption strong {display:block;font-size:clamp(18px,1.6vw,26px);font-weight:500;line-height:1.2}
+.piano-hint {font-size:clamp(11px,1vw,15px);line-height:1.35;text-align:right;color:#e2e7ff;max-width:44%}
+.piano-bed {
+  --count:29;--first:0;position:relative;width:min(calc(100% - 2 * var(--gut)),var(--wrap));
+  height:clamp(115px,11.4vw,186px);margin:auto;
+}
+.piano-stage,.piano-bodies {position:absolute;inset:0}
+.piano-key {
+  --breadth:.97;--ivory:#f8f3e2;--foot:#dbd1b5;--end:#b6a987;--edge:#ac9f83;--shadow:#c5b99a;
+  position:absolute;left:calc((var(--slot) - var(--first)) * 100% / var(--count));top:0;
+  width:calc(var(--breadth) * 100% / var(--count));height:100%;border-radius:0 0 2px 2px;
+  background:linear-gradient(180deg,var(--shadow),var(--ivory) 16%,var(--ivory) 89%,var(--foot));
+  border-bottom:5px solid var(--end);touch-action:manipulation;
+}
+.piano-key.black {
+  --breadth:.60;--ivory:#282b33;--foot:#1e2028;--end:#11131c;--edge:#10121a;--shadow:#494c53;
+  z-index:1;height:61%;border-bottom-width:6px;
+}
+.piano-key.expected {--ivory:#ffdc56;--foot:#f1c443;--end:#b89331;--edge:#ad832c;--shadow:#e7bf42}
+.key-body {display:none;pointer-events:none}
+.key-action {position:absolute;inset:0;width:100%;height:100%;touch-action:manipulation}
+.piano-stage[inert] .key-action {display:none}
+.piano-stage:not([inert]) .piano-key:active {background:var(--foot);border-bottom-width:2px}
+.home .key-action:focus-visible {outline:3px solid #fb791a;outline-offset:-3px;z-index:3}
+.piano-stage.airborne {
+  position:fixed;inset:0;z-index:1;pointer-events:none;overflow:hidden;
+}
+.airborne .piano-bodies {transform-style:preserve-3d}
+.airborne .piano-key.white:not(.expected) {
+  --ivory:color-mix(in srgb,#f8f3e2,#d7c7a2 var(--orbit-tone,0%));
+  --foot:color-mix(in srgb,#dbd1b5,#b9a77d var(--orbit-tone,0%));
+  --shadow:color-mix(in srgb,#c5b99a,#ab9a79 var(--orbit-tone,0%));
+}
+.airborne .piano-key {
+  display:block;left:0;top:0;width:0;height:0;pointer-events:none;
+  z-index:auto;transform-style:preserve-3d;border:0;background:none;
+}
+.airborne .key-body {display:block;position:absolute;left:-8px;top:-50px;width:16px;height:100px;transform-origin:center;transform-style:preserve-3d}
+.airborne .key-body::before,.airborne .key-body::after,.airborne .key-body i {content:'';position:absolute;display:block}
+.airborne .key-body::before,.airborne .key-body::after {inset:0;border-radius:.6px .6px 1.2px 1.2px}
+.airborne .key-body::before {background:linear-gradient(98deg,var(--foot),var(--ivory) 22%,var(--ivory) 93%,var(--foot));transform:translateZ(.15px);backface-visibility:hidden}
+.airborne .key-body::after {background:linear-gradient(85deg,var(--foot),var(--shadow));transform:translateZ(-5px) rotateY(180deg);backface-visibility:hidden}
+.airborne .key-front {left:0;bottom:0;width:16px;height:5px;background:var(--end);transform-origin:bottom;transform:rotateX(90deg)}
+.airborne .key-side {right:0;top:0;width:5px;height:100px;background:var(--edge);transform-origin:right;transform:rotateY(-90deg)}
+/* The opposite side and heel close the key when its back rotates towards the visitor. */
+.airborne .key-side::after,.airborne .key-front::after {content:'';position:absolute;inset:0;background:inherit}
+.airborne .key-side::after {transform:translateZ(16px)}
+.airborne .key-front::after {transform:translateZ(100px)}
+@media (max-width:700px) {
+  .home .instrument {padding-bottom:18px}
+  .piano-bed {--count:15;--first:7;width:100%;height:clamp(92px,24vw,147px)}
+  .piano-key.wing {display:none}
+  .airborne .piano-key.wing {display:block}
+  .encore .encore-copy {padding-bottom:40px}
+}
+@media (prefers-reduced-motion:no-preference) {
+  .illuminated .key-action::before {
+    content:'';position:absolute;inset:0;pointer-events:none;opacity:0;
+    background:linear-gradient(#ffe085 0%,#fff8c6 38%,#ffdd61 86%,#ffc33f);
+    box-shadow:0 0 15px 2px #ffce477a;
+    animation:key-light .34s var(--light-delay) ease-out;
+  }
+  .illuminated .black .key-action::before {
+    background:linear-gradient(#ffc94c15,#ffdd6855 80%,#ffe59a);box-shadow:none;
+  }
+  .illuminated .expected .key-action::before {
+    background:linear-gradient(#fff7cc,#fffce6 65%,#ffed9c);
+    box-shadow:0 0 24px 6px #ffcf558c;
+    animation-duration:.68s;
+  }
+  @keyframes key-light {0%,100% {opacity:0} 23% {opacity:1}}
+  .poster-copy h1 {animation:letter-entry .75s cubic-bezier(.2,.78,.22,1) both}
+  .lesson-deck figure:not([hidden]) .app-screen {animation:screen-entry .33s ease-out both}
+  @keyframes letter-entry {from {transform:translateY(14px);opacity:.35} to {transform:translateY(0);opacity:1}}
+  @keyframes screen-entry {from {transform:translateY(8px);opacity:.6} to {transform:translateY(0);opacity:1}}
+}
+@media (prefers-reduced-motion:reduce) {
+  .home *, .home *::before,.home *::after {animation-duration:.001ms!important;animation-delay:0s!important;transition-duration:.001ms!important}
+}

@@ -5,12 +5,12 @@
 
   // header turns solid once the dark top band has scrolled under it
   const top = document.getElementById('top');
-  const band = document.querySelector('.stage, .band');
-  const solid = () => {
-    const edge = band ? band.getBoundingClientRect().bottom - 68 : 0;
-    top.classList.toggle('solid', edge <= 0);
-  };
-  addEventListener('scroll', solid, { passive: true }); solid();
+  const band = document.querySelector('.cover, .band');
+  if (band) {
+    new IntersectionObserver(([entry]) => {
+      top.classList.toggle('solid', !entry.isIntersecting);
+    }, {rootMargin:'-68px 0px 0px'}).observe(band);
+  } else top.classList.add('solid');
 
   // mobile menu: close on link, Escape, outside tap
   const menu = document.querySelector('.menu');
@@ -39,20 +39,6 @@
   }), { rootMargin: '200px 0px' });
   vids.forEach((v) => vio.observe(v));
   reduce.addEventListener('change', () => vids.forEach((v) => (reduce.matches ? v.pause() : vio.unobserve(v) || vio.observe(v))));
-
-  // modes: one screen at a time on wide screens
-  const modes = document.querySelector('[data-modes]');
-  if (modes) {
-    const items = [...modes.querySelectorAll('.mode')];
-    const pick = (m) => items.forEach((it) => { const on = it === m; it.classList.toggle('is-on', on); it.querySelector('button').setAttribute('aria-pressed', on); });
-    items.forEach((it) => {
-      const b = it.querySelector('button');
-      b.addEventListener('click', () => pick(it));
-      b.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') pick(it); });
-    });
-    // decode every mode screen once the section is close, so switching never shows a blank
-    new IntersectionObserver(([e], o) => { if (e.isIntersecting) { modes.querySelectorAll('img').forEach((i) => { i.loading = 'eager'; }); o.disconnect(); } }, { rootMargin: '400px 0px' }).observe(modes);
-  }
 
   // static key strips light under a finger
   document.querySelectorAll('.keys').forEach((k) => k.addEventListener('pointerdown', (e) => {
