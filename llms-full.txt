@@ -26,6 +26,7 @@ Facts (checked 2026-12-13):
 - [24 major and minor piano chords with keyboard diagrams and sound](https://keylitpiano.com/piano-chords/)
 - [Piano chord progressions](https://keylitpiano.com/piano-chords/progressions/)
 - [Wham! – Last Christmas piano accompaniment](https://keylitpiano.com/last-christmas-piano-chords/)
+- [Mariah Carey – All I Want for Christmas Is You piano accompaniment](https://keylitpiano.com/all-i-want-for-christmas-is-you-piano-chords/)
 - [Sia – Snowman piano accompaniment](https://keylitpiano.com/snowman-piano-chords/)
 - [How it works: learn piano without a MIDI cable](https://keylitpiano.com/learn-piano-without-midi/)
 - [FAQ](https://keylitpiano.com/faq/)
@@ -111,6 +112,41 @@ During practice, Keylit analyses sound on your device without saving it. When yo
 ### Try it on your piano
 L. van Beethoven · WoO 59 Für Elise
 Play the highlighted keys
+
+---
+
+# Mariah Carey – All I Want for Christmas Is You Piano Chords: Accompaniment
+URL: https://keylitpiano.com/all-i-want-for-christmas-is-you-piano-chords/
+
+Keylit Piano / Piano chords
+## Mariah Carey – All I Want for Christmas Is You piano chords
+4/4 · ♩ = 150
+Sheet music for both hands, a sound to hear and the MIDI file. Press a chord to hear its keys.
+Listen to the accompaniment
+Download MIDI
+### Chords
+G
+Em
+C
+D
+Cm/D#
+D#m
+B7
+G/D
+E7
+Am
+Dsus4
+Am7
+B
+D#
+D7
+B/F#
+Bm
+You can practise this accompaniment in Keylit Piano.
+Loading the sheet music…
+### More accompaniments
+- Last Christmas piano chords
+- Snowman piano chords
 
 ---
 
@@ -330,6 +366,7 @@ A
 You can practise this accompaniment in Keylit Piano.
 Loading the sheet music…
 ### More accompaniments
+- All I Want for Christmas Is You piano chords
 - Snowman piano chords
 
 ---
@@ -598,6 +635,7 @@ Listen
 Chord progressions
 ### Play an accompaniment
 - Wham! – Last Christmas
+- Mariah Carey – All I Want for Christmas Is You
 - Sia – Snowman
 Practise these chords in Keylit Piano.
 
@@ -917,6 +955,7 @@ You can practise this accompaniment in Keylit Piano.
 Loading the sheet music…
 ### More accompaniments
 - Last Christmas piano chords
+- All I Want for Christmas Is You piano chords
 
 ---
 
