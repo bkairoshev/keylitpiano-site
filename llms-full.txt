@@ -27,6 +27,7 @@ Facts (checked 2026-12-13):
 - [Piano chord progressions](https://keylitpiano.com/piano-chords/progressions/)
 - [Wham! – Last Christmas piano accompaniment](https://keylitpiano.com/last-christmas-piano-chords/)
 - [Mariah Carey – All I Want for Christmas Is You piano accompaniment](https://keylitpiano.com/all-i-want-for-christmas-is-you-piano-chords/)
+- [ABBA – Happy New Year piano accompaniment](https://keylitpiano.com/happy-new-year-piano-chords/)
 - [Sia – Snowman piano accompaniment](https://keylitpiano.com/snowman-piano-chords/)
 - [How it works: learn piano without a MIDI cable](https://keylitpiano.com/learn-piano-without-midi/)
 - [FAQ](https://keylitpiano.com/faq/)
@@ -148,6 +149,7 @@ You can practise this accompaniment in Keylit Piano.
 Loading the sheet music…
 ### More accompaniments
 - Last Christmas piano chords
+- Happy New Year piano chords
 - Snowman piano chords
 
 ---
@@ -314,6 +316,42 @@ Updated 2026-12-13 · facts about other apps checked 2026-11-27 from the sources
 
 ---
 
+# ABBA – Happy New Year Piano Chords: Accompaniment
+URL: https://keylitpiano.com/happy-new-year-piano-chords/
+
+Keylit Piano / Piano chords
+## ABBA – Happy New Year piano chords
+4/4 · ♩ = 66.67
+Sheet music for both hands, a sound to hear and the MIDI file. Press a chord to hear its keys.
+Listen to the accompaniment
+Download MIDI
+♩ = 66.67 1 — 8
+### Chords
+A
+E
+Bm7
+A/C#
+Esus4
+D
+C#/F
+F#m
+F#7/A#
+F#7
+Bm
+E7
+C#m7
+C#m
+F#/A#
+B7/A
+You can practise this accompaniment in Keylit Piano.
+Loading the sheet music…
+### More accompaniments
+- Last Christmas piano chords
+- All I Want for Christmas Is You piano chords
+- Snowman piano chords
+
+---
+
 # Turn a solo piano recording into sheet music
 URL: https://keylitpiano.com/import-your-own-songs/
 
@@ -369,6 +407,7 @@ You can practise this accompaniment in Keylit Piano.
 Loading the sheet music…
 ### More accompaniments
 - All I Want for Christmas Is You piano chords
+- Happy New Year piano chords
 - Snowman piano chords
 
 ---
@@ -638,6 +677,7 @@ Chord progressions
 ### Play an accompaniment
 - Wham! – Last Christmas
 - Mariah Carey – All I Want for Christmas Is You
+- ABBA – Happy New Year
 - Sia – Snowman
 Practise these chords in Keylit Piano.
 
@@ -958,6 +998,7 @@ Loading the sheet music…
 ### More accompaniments
 - Last Christmas piano chords
 - All I Want for Christmas Is You piano chords
+- Happy New Year piano chords
 
 ---
 
