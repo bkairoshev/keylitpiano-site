@@ -127,6 +127,7 @@ Sheet music for both hands, a sound to hear and the MIDI file. Press a chord to 
 Listen to the accompaniment
 Download MIDI
 YouTube ↗ YouTube Shorts ↗
+♩ = 150 1 — 8
 Watch the video · All I Want for Christmas Is You
 ### Chords
 G
@@ -400,7 +401,7 @@ Sheet music for both hands, a sound to hear and the MIDI file. Press a chord to 
 Listen to the accompaniment
 Download MIDI
 YouTube ↗
-♩ = 107 1 — 8
+♩ = 106.87 1 — 8
 Watch the video · Last Christmas
 ### Chords
 D
@@ -801,7 +802,7 @@ URL: https://keylitpiano.com/privacy/
 Keylit Piano / Privacy
 ## Privacy policy
 Читать по-русски
-Effective date: 2026-11-19. Updated for Keylit Piano 1.1.5 on 2026-12-13.
+Effective date: 2026-11-19. Updated for Keylit Piano 1.1.6 on 2026-12-16.
 Microphone. Keylit Piano asks for the microphone to hear the notes you play on your piano or synthesizer. The sound is
 analysed on your device in real time. During practice, the sound is not saved. When you choose Record to add a piece,
 the app creates a temporary audio file on your device to transcribe the notes. It deletes that file when you finish or cancel the import.
@@ -828,6 +829,7 @@ account or other apps). No song titles, audio, file names, e-mail or other free 
 count how many people reach each step. They are processed on our behalf by TelemetryDeck (TelemetryDeck GmbH, Germany),
 which does not store IP addresses. You can switch this off at any time in Settings → «Anonymous statistics»; then
 nothing is sent. Uninstalling the app removes the identifier.
+Our website. At launch the app downloads a small file from keylitpiano.com that names the oldest app version that may still run. When you open the library, it downloads the list of free songs from the same site. These requests carry no identifier, cookie or data about you. The site is hosted by GitHub Pages, which receives your IP address like any website does.
 Purchases. In-app purchases are handled by the Apple App Store or Google Play under their own privacy policies.
 Keylit Piano receives only the purchase status, never your payment details.
 E-mail. Keylit Piano does not ask for or read your e-mail address. If you write to us (Settings → feedback, or the contact
@@ -835,9 +837,10 @@ address below) or leave an e-mail address in a form we link to, we receive that 
 reply to you, do not share it with anyone and do not use it for advertising. You decide whether to write; to have your messages
 deleted, ask us at the contact address.
 Children. Keylit Piano collects no personal data from anyone, including children, except an e-mail address that a person chooses to send us as described above; the anonymous statistics contain none.
+Terms. See the terms of use .
 Contact. support@ait-labs.kz
 ### Политика конфиденциальности (русский)
-Дата вступления в силу: 19.11.2026. Обновлено 13.12.2026 для Keylit Piano 1.1.5.
+Дата вступления в силу: 19.11.2026. Обновлено 16.12.2026 для Keylit Piano 1.1.6.
 Микрофон. Keylit Piano использует микрофон, чтобы слышать ноты, которые вы играете на пианино или синтезаторе. Звук
 анализируется на устройстве в реальном времени. Во время занятий звук не сохраняется. Когда вы нажимаете «Записать»,
 чтобы добавить пьесу, приложение создаёт на устройстве временный аудиофайл для распознавания нот. При завершении или отмене
@@ -863,6 +866,7 @@ Contact. support@ait-labs.kz
 передаются. Мы используем сигналы только чтобы считать, сколько людей доходит до каждого шага. Сигналы обрабатывает по нашему
 поручению TelemetryDeck (TelemetryDeck GmbH, Германия); IP-адреса он не хранит. Отключить можно в любой момент: Настройки →
 «Анонимная статистика», тогда ничего не отправляется. Удаление приложения удаляет идентификатор.
+Наш сайт. При запуске приложение скачивает с keylitpiano.com небольшой файл с самой старой версией приложения, которая ещё может работать. Когда вы открываете библиотеку, оно скачивает с того же сайта список бесплатных песен. Эти запросы не содержат идентификатора, cookie или данных о вас. Сайт размещён на GitHub Pages, который, как любой сайт, получает ваш IP-адрес.
 Покупки. Покупки в приложении обрабатывают Apple App Store или Google Play по своим политикам конфиденциальности.
 Keylit Piano получает только статус покупки, но не платёжные данные.
 Электронная почта. Keylit Piano не запрашивает и не читает ваш адрес e-mail. Если вы напишете нам (Настройки → обратная связь
@@ -870,6 +874,7 @@ Keylit Piano получает только статус покупки, но н�
 Мы используем его только чтобы ответить вам, никому не передаём и не используем для рекламы. Писать или нет — решаете вы;
 чтобы удалить ваши сообщения, напишите нам по контактному адресу.
 Дети. Keylit Piano не собирает персональные данные ни у кого, в том числе у детей, кроме адреса e-mail, который человек сам решил нам прислать (см. выше); анонимная статистика их не содержит.
+Условия. См. условия использования .
 Контакт. support@ait-labs.kz
 
 ---
@@ -1058,6 +1063,62 @@ Which one is better for an acoustic piano without MIDI?
 An acoustic piano has no MIDI output, so a microphone app such as Keylit Piano fits it directly. A MIDI app needs extra hardware.
 All apps compared Piano app not hearing your notes? Piano apps with no subscription All questions
 Updated 2026-12-13 · facts about other apps checked 2026-11-27 from the sources named
+
+---
+
+# Keylit Piano — Terms of Use
+URL: https://keylitpiano.com/terms/
+
+Keylit Piano / Terms
+## Terms of use
+Читать по-русски
+Effective date: 2026-12-17.
+Who we are. Keylit Piano (the app, the website keylitpiano.com and the Keylit tools for AI assistants) is provided by
+the sole proprietorship «AIT», Republic of Kazakhstan. Contact: support@ait-labs.kz. By using Keylit Piano you accept these terms.
+Using Keylit Piano. You may use Keylit Piano for your own practice and teaching. Do not copy, resell or redistribute the
+app, and do not try to break its protection or access limits, except where the law allows it.
+Purchases. Purchases in the app are made through the Apple App Store or Google Play under their terms. Refunds are handled
+by the store where you bought. A purchase unlocks the features described in the app at the time of purchase.
+Your pieces. Pieces you record or import stay on your device. You are responsible for having the right to use the music
+you import or share.
+Music on the website. Sheet music, MIDI files and videos on keylitpiano.com are for personal practice unless a page says
+otherwise.
+AI assistants. Keylit offers tools for AI assistants such as ChatGPT, Claude, Gemini and Grok. The assistant writes the
+exercises and answers, and they can contain mistakes. Your conversation is covered by the assistant provider's own terms and privacy
+policy; Keylit does not receive it. A link from an assistant only opens Keylit; nothing starts playing, recording or buying until you
+tap it yourself.
+No guarantee. We work to keep Keylit Piano accurate and available, but note detection depends on your instrument, room and
+device, and we provide the service as it is. To the extent the law allows, we are not liable for indirect losses. Nothing in these
+terms limits your rights as a consumer under the law that applies to you.
+Changes. We may update these terms. The effective date above shows the current version.
+Law. These terms are governed by the law of the Republic of Kazakhstan, unless the consumer law of your country requires
+otherwise.
+Privacy. See the privacy policy .
+Contact. support@ait-labs.kz
+### Условия использования (русский)
+Дата вступления в силу: 17.12.2026.
+Кто мы. Keylit Piano (приложение, сайт keylitpiano.com и инструменты Keylit для ИИ-ассистентов) предоставляет
+ИП «AIT», Республика Казахстан. Контакт: support@ait-labs.kz. Пользуясь Keylit Piano, вы принимаете эти условия.
+Использование. Keylit Piano можно использовать для своих занятий и для обучения. Не копируйте, не перепродавайте и не
+распространяйте приложение и не пытайтесь обойти его защиту или ограничения доступа, кроме случаев, разрешённых законом.
+Покупки. Покупки в приложении проходят через Apple App Store или Google Play по их условиям. Возвраты оформляет магазин,
+в котором вы покупали. Покупка открывает функции, описанные в приложении на момент покупки.
+Ваши пьесы. Пьесы, которые вы записали или добавили, остаются на вашем устройстве. Вы отвечаете за то, что имеете право
+использовать музыку, которую добавляете или которой делитесь.
+Музыка на сайте. Ноты, MIDI-файлы и видео на keylitpiano.com предназначены для личных занятий, если на странице не сказано
+иное.
+ИИ-ассистенты. Keylit предлагает инструменты для ИИ-ассистентов, таких как ChatGPT, Claude, Gemini и Grok. Упражнения и
+ответы пишет ассистент, и в них могут быть ошибки. На ваш разговор распространяются условия и политика конфиденциальности
+поставщика ассистента; Keylit его не получает. Ссылка от ассистента только открывает Keylit: ничего не начинает играть, записывать
+или покупаться, пока вы сами не нажмёте.
+Без гарантий. Мы стараемся, чтобы Keylit Piano работал точно и был доступен, но распознавание нот зависит от инструмента,
+помещения и устройства, и сервис предоставляется как есть. В пределах, допустимых законом, мы не отвечаем за косвенные убытки. Ничто в
+этих условиях не ограничивает ваши права потребителя по применимому к вам закону.
+Изменения. Мы можем обновлять эти условия. Действующую версию показывает дата вступления в силу выше.
+Право. Эти условия регулируются законодательством Республики Казахстан, если законодательство о защите прав потребителей
+вашей страны не требует иного.
+Конфиденциальность. См. политику конфиденциальности .
+Контакт. support@ait-labs.kz
 
 ---
 
