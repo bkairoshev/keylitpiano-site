@@ -27,6 +27,7 @@ Facts (checked 2026-12-13):
 - [Piano chord progressions](https://keylitpiano.com/piano-chords/progressions/)
 - [Wham! – Last Christmas piano accompaniment](https://keylitpiano.com/last-christmas-piano-chords/)
 - [Mariah Carey – All I Want for Christmas Is You piano accompaniment](https://keylitpiano.com/all-i-want-for-christmas-is-you-piano-chords/)
+- [Traditional – Auld Lang Syne piano accompaniment](https://keylitpiano.com/auld-lang-syne-piano-chords/)
 - [ABBA – Happy New Year piano accompaniment](https://keylitpiano.com/happy-new-year-piano-chords/)
 - [Sia – Snowman piano accompaniment](https://keylitpiano.com/snowman-piano-chords/)
 - [Franz Xaver Gruber – Stille Nacht (Silent Night) piano accompaniment](https://keylitpiano.com/stille-nacht-piano-chords/)
@@ -152,6 +153,42 @@ You can practise this accompaniment in Keylit Piano.
 Loading the sheet music…
 ### More accompaniments
 - Last Christmas piano chords
+- Auld Lang Syne piano chords
+- Happy New Year piano chords
+- Snowman piano chords
+- Stille Nacht (Silent Night) piano chords
+- The Last Goodbye piano chords
+
+---
+
+# Traditional – Auld Lang Syne Piano Chords: Accompaniment
+URL: https://keylitpiano.com/auld-lang-syne-piano-chords/
+
+Keylit Piano / Piano chords
+## Traditional – Auld Lang Syne piano chords
+4/4 · ♩ = 85.56
+Sheet music for both hands, a sound to hear and the MIDI file. Press a chord to hear its keys.
+Listen to the accompaniment
+Download MIDI
+YouTube ↗
+♩ = 85.56 1 — 8
+Watch the video · Auld Lang Syne
+### Chords
+Am
+C
+G
+F
+Em
+G#
+C#
+A#m
+F#
+Cm
+You can practise this accompaniment in Keylit Piano.
+Loading the sheet music…
+### More accompaniments
+- Last Christmas piano chords
+- All I Want for Christmas Is You piano chords
 - Happy New Year piano chords
 - Snowman piano chords
 - Stille Nacht (Silent Night) piano chords
@@ -355,6 +392,7 @@ Loading the sheet music…
 ### More accompaniments
 - Last Christmas piano chords
 - All I Want for Christmas Is You piano chords
+- Auld Lang Syne piano chords
 - Snowman piano chords
 - Stille Nacht (Silent Night) piano chords
 - The Last Goodbye piano chords
@@ -416,6 +454,7 @@ You can practise this accompaniment in Keylit Piano.
 Loading the sheet music…
 ### More accompaniments
 - All I Want for Christmas Is You piano chords
+- Auld Lang Syne piano chords
 - Happy New Year piano chords
 - Snowman piano chords
 - Stille Nacht (Silent Night) piano chords
@@ -688,6 +727,7 @@ Chord progressions
 ### Play an accompaniment
 - Wham! – Last Christmas
 - Mariah Carey – All I Want for Christmas Is You
+- Traditional – Auld Lang Syne
 - ABBA – Happy New Year
 - Sia – Snowman
 - Franz Xaver Gruber – Stille Nacht (Silent Night)
@@ -702,50 +742,51 @@ URL: https://keylitpiano.com/piano-chords/progressions/
 Keylit Piano / Piano chords / Progressions
 ## Piano chord progressions
 Progression | Chords | Bars | BPM
-50s loop: C–Am–F–G |
+6. 50s Classic: C-Am-F-G |
 C
 Am
 F
 G
-| 4 | 66
-Minor pop loop: Am–F–C–G |
+| 4 | 84
+5. Emotional Loop: Am-F-C-G |
 Am
 F
 C
 G
-| 4 | 66
-12-bar blues: C–F–G7 |
+| 4 | 84
+8. 12-Bar Blues |
 C
 F
+C
+G
+| 12 | 82
+1. Easy Pop Loop: Em-G-Am-C |
+Em
+G
+Am
+C
+| 4 | 80
+3. Three-Chord Folk: G-C-D-G |
+G
+C
+D
+| 4 | 82
+7. Jazz Cadence: Dm7-G7-Cmaj7 |
+Dm7
 G7
-| 12 | 66
-Two chords: Em–G, Am–C |
-Em
-G
-Am
-C
-| 8 | 66
-Three chords: G–C–D |
-G
-C
-D
-| 3 | 66
-II–V–I: Dm–G–C |
-Dm
-G
-C
-| 3 | 66
-Pop loop: G–D–Em–C |
+Cmaj7
+| 4 | 78
+4. Pop Loop: G-D-Em-C |
 G
 D
 Em
 C
-| 4 | 66
-Chords T–S–D |
+| 4 | 84
+2. Three Basic Chords: C-F-G-C |
 C
 F
 G
-| 5 | 70
+| 4 | 80
 Practise these chords in Keylit Piano.
 
 ---
@@ -1015,6 +1056,7 @@ Loading the sheet music…
 ### More accompaniments
 - Last Christmas piano chords
 - All I Want for Christmas Is You piano chords
+- Auld Lang Syne piano chords
 - Happy New Year piano chords
 - Stille Nacht (Silent Night) piano chords
 - The Last Goodbye piano chords
@@ -1042,6 +1084,7 @@ Loading the sheet music…
 ### More accompaniments
 - Last Christmas piano chords
 - All I Want for Christmas Is You piano chords
+- Auld Lang Syne piano chords
 - Happy New Year piano chords
 - Snowman piano chords
 - The Last Goodbye piano chords
@@ -1180,6 +1223,7 @@ Loading the sheet music…
 ### More accompaniments
 - Last Christmas piano chords
 - All I Want for Christmas Is You piano chords
+- Auld Lang Syne piano chords
 - Happy New Year piano chords
 - Snowman piano chords
 - Stille Nacht (Silent Night) piano chords
