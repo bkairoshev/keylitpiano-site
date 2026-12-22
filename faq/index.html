@@ -9,7 +9,52 @@
 <link rel="alternate" hreflang="en" href="https://keylitpiano.com/faq/"><link rel="alternate" hreflang="x-default" href="https://keylitpiano.com/faq/">
 <meta name="theme-color" content="#223bbc">
 <meta name="color-scheme" content="light dark">
-<meta name="apple-itunes-app" content="app-id=6834934271">
+<meta name="apple-itunes-app" content="app-id=6834934271, affiliate-data=pt=129803597&amp;ct=faq&amp;mt=8">
+
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+(function() {
+const id = "G-HV0LTPHNYP";
+const manager = "GTM-T6BGD8BJ";
+const denied = { analytics_storage: 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' };
+gtag('consent', 'default', denied);
+let allowed = null;
+let loaded = false;
+window.keylitAnalyticsConsent = function(choice) {
+  if (typeof choice !== 'boolean' || choice === allowed) return;
+  allowed = choice;
+  window['ga-disable-' + id] = !allowed;
+  gtag('consent', 'update', { ...denied, analytics_storage: allowed ? 'granted' : 'denied' });
+  if (!allowed || loaded) return;
+  loaded = true;
+  if (manager) {
+    dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
+  } else {
+    gtag('js', new Date());
+    gtag('config', id);
+  }
+  const script = document.createElement('script');
+  script.async = true;
+  script.src = "https://www.googletagmanager.com/gtm.js?id=GTM-T6BGD8BJ";
+  document.head.appendChild(script);
+};
+document.addEventListener('click', function(event) {
+  if (!allowed) return;
+  const link = event.target.closest('a[href]');
+  if (!link) return;
+  const apple = link.hostname === 'apps.apple.com' && link.pathname.split('/').at(-1) === "id6834934271";
+  const play = link.hostname === 'play.google.com' && link.pathname === '/store/apps/details' &&
+    new URLSearchParams(link.search).get('id') === "app.keylit";
+  const store = apple ? 'app_store' : play ? 'google_play' : null;
+  if (!store) return;
+  const fields = {store: store, page_path: location.pathname};
+  if (manager) dataLayer.push({event: 'store_click', ...fields});
+  else gtag('event', 'store_click', {...fields, transport_type: 'beacon'});
+});
+})();
+</script>
+<link rel="stylesheet" href="/assets/css/consent.css?v=b6efd433">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Keylit Piano">
 <meta property="og:title" content="Keylit Piano FAQ: setup, price, privacy, devices">
@@ -100,8 +145,8 @@
   </div></section>
 
   <div class="badges ">
-  <a class="badge" href="https://apps.apple.com/app/id6834934271" rel="noopener"><img src="/assets/img/badge-app-store.svg" alt="Download on the App Store" width="150" height="50"></a>
-  <a class="badge" href="https://play.google.com/store/apps/details?id=app.keylit" rel="noopener"><img src="/assets/img/badge-google-play.svg" alt="Get it on Google Play" width="169" height="50"></a>
+  <a class="badge" href="https://apps.apple.com/app/id6834934271?pt=129803597&amp;ct=faq&amp;mt=8" rel="noopener"><img src="/assets/img/badge-app-store.svg" alt="Download on the App Store" width="150" height="50"></a>
+  <a class="badge" href="https://play.google.com/store/apps/details?id=app.keylit&amp;referrer=utm_source%3Dsite%26utm_medium%3Dseo%26utm_campaign%3Dfaq" rel="noopener"><img src="/assets/img/badge-google-play.svg" alt="Get it on Google Play" width="169" height="50"></a>
 </div>
   <p class="related"><a href="/learn-piano-without-midi/">How it works</a><a href="/simply-piano-alternative/">Compare</a><a href="/piano-app-no-subscription/">No subscription</a></p>
   <p class="updated">Updated <time datetime="2026-12-13">2026-12-13</time></p>
@@ -115,13 +160,27 @@
       <a href="/piano-chords/">Piano chords</a><a href="/#how">How it works</a><a href="/simply-piano-alternative/">Compare</a><a href="/piano-apps-compared/">All apps compared</a><a href="/piano-app-no-subscription/">No subscription</a><a href="/faq/">FAQ</a>
       <a href="/whats-new/">What’s new</a>
       <a href="/privacy/">Privacy</a>
-      <a href="https://apps.apple.com/app/id6834934271" rel="noopener">App Store</a><a href="https://play.google.com/store/apps/details?id=app.keylit" rel="noopener">Google Play</a>
+      <button type="button" class="consent-open" aria-haspopup="dialog" data-consent-open hidden>Privacy choices</button>
+      <a href="https://apps.apple.com/app/id6834934271?pt=129803597&amp;ct=faq&amp;mt=8" rel="noopener">App Store</a><a href="https://play.google.com/store/apps/details?id=app.keylit&amp;referrer=utm_source%3Dsite%26utm_medium%3Dseo%26utm_campaign%3Dfaq" rel="noopener">Google Play</a>
       <a href="https://www.instagram.com/keylit_piano/" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@keylit_piano" rel="noopener">TikTok</a><a href="https://www.threads.net/@keylit_piano" rel="noopener">Threads</a><a href="https://x.com/keylit_piano" rel="noopener">X</a><a href="https://www.facebook.com/profile.php?id=61597333148006" rel="noopener">Facebook</a><a href="https://www.linkedin.com/company/keylit-piano/" rel="noopener">LinkedIn</a>
     </nav>
     <nav class="foot__langs" aria-label="Language"><a href="/" lang="en">English</a><a href="/de/" lang="de">Deutsch</a><a href="/es/" lang="es">Español</a><a href="/fr/" lang="fr">Français</a><a href="/ja/" lang="ja">日本語</a><a href="/ko/" lang="ko">한국어</a><a href="/pt-br/" lang="pt-BR">Português (Brasil)</a><a href="/ru/" lang="ru">Русский</a><a href="/kk/" lang="kk">Қазақша</a></nav>
-    <p class="foot__meta">@keylit_piano · Updated <time datetime="2026-12-13">2026-12-13</time> · No cookies, no trackers.</p>
+    <p class="foot__meta">@keylit_piano · Updated <time datetime="2026-12-13">2026-12-13</time></p>
   </div>
 </footer>
+<dialog id="site-consent" aria-labelledby="consent-title" aria-describedby="consent-description" data-consent-prompt="true" data-clarity-id="" data-clarity-mask="true">
+  <h2 id="consent-title">Privacy choices</h2>
+  <p id="consent-description">Choose which optional tools Keylit Piano may use on this site.</p>
+  <form>
+    <label><input type="checkbox" name="analytics"> Google Analytics · page visits and store clicks</label>
+    
+    <a href="/privacy/">Privacy policy</a>
+    <div class="consent-actions">
+      <button type="button" data-consent-reject>Reject optional tools</button>
+      <button type="submit">Save choices</button>
+    </div>
+  </form>
+</dialog><script src="/assets/js/consent.js?v=d9bc65a7" defer></script>
 <script src="/assets/js/site.js?v=33c06b52" defer></script>
 
 

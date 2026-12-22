@@ -1,0 +1,10 @@
+#site-consent { box-sizing: border-box; width: min(36rem, calc(100% - 2rem)); padding: 1.5rem; border: 1px solid var(--line); border-radius: 1rem; background: var(--paper); color: var(--text); }
+#site-consent::backdrop { background: rgb(0 0 0 / 62%); }
+#site-consent h2 { margin: 0 0 0.65rem; }
+#site-consent form { display: grid; gap: 0.75rem; }
+#site-consent label { display: flex; align-items: center; gap: 0.55rem; min-height: 2.75rem; }
+#site-consent input { width: 1.15rem; height: 1.15rem; flex: none; }
+.consent-open { min-height: 2.75rem; text-decoration: underline; color: #dbe1e5; }
+.consent-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.consent-actions button { flex: 1 1 10rem; min-height: 2.75rem; padding: 0.5rem; border: 1px solid currentColor; border-radius: 0.5rem; }
+.consent-actions button:hover { background: var(--s1); }

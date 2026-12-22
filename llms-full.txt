@@ -876,13 +876,14 @@ count how many people reach each step. They are processed on our behalf by Telem
 which does not store IP addresses. You can switch this off at any time in Settings → «Anonymous statistics»; then
 nothing is sent. Uninstalling the app removes the identifier.
 Our website. At launch the app downloads a small file from keylitpiano.com that names the oldest app version that may still run. When you open the library, it downloads the list of free songs from the same site. These requests carry no identifier, cookie or data about you. The site is hosted by GitHub Pages, which receives your IP address like any website does.
+Website measurement. If you allow Google Analytics, Google receives information about your browser and device, visited pages, and clicks to our store listings. Google Analytics stores cookies. Advertising features are disabled. The site saves your choices in your browser. To change or withdraw consent, open Privacy choices at the bottom of any page.
 Purchases. In-app purchases are handled by the Apple App Store or Google Play under their own privacy policies.
 Keylit Piano receives only the purchase status, never your payment details.
 E-mail. Keylit Piano does not ask for or read your e-mail address. If you write to us (Settings → feedback, or the contact
 address below) or leave an e-mail address in a form we link to, we receive that address and what you wrote. We use it only to
 reply to you, do not share it with anyone and do not use it for advertising. You decide whether to write; to have your messages
 deleted, ask us at the contact address.
-Children. Keylit Piano collects no personal data from anyone, including children, except an e-mail address that a person chooses to send us as described above; the anonymous statistics contain none.
+Children. The Keylit Piano app does not ask children for personal information. If someone contacts us by e-mail, we handle the message and address as described above.
 Terms. See the terms of use .
 Contact. support@ait-labs.kz
 ### Политика конфиденциальности (русский)
@@ -913,13 +914,14 @@ Contact. support@ait-labs.kz
 поручению TelemetryDeck (TelemetryDeck GmbH, Германия); IP-адреса он не хранит. Отключить можно в любой момент: Настройки →
 «Анонимная статистика», тогда ничего не отправляется. Удаление приложения удаляет идентификатор.
 Наш сайт. При запуске приложение скачивает с keylitpiano.com небольшой файл с самой старой версией приложения, которая ещё может работать. Когда вы открываете библиотеку, оно скачивает с того же сайта список бесплатных песен. Эти запросы не содержат идентификатора, cookie или данных о вас. Сайт размещён на GitHub Pages, который, как любой сайт, получает ваш IP-адрес.
+Статистика сайта. Если вы разрешите Google Analytics, Google получит данные о вашем устройстве и браузере, посещённых страницах и переходах в магазины. Google Analytics сохраняет cookie. Рекламные функции отключены. Сайт хранит ваш выбор в браузере. Изменить или отозвать согласие можно через «Настройки конфиденциальности» внизу любой страницы.
 Покупки. Покупки в приложении обрабатывают Apple App Store или Google Play по своим политикам конфиденциальности.
 Keylit Piano получает только статус покупки, но не платёжные данные.
 Электронная почта. Keylit Piano не запрашивает и не читает ваш адрес e-mail. Если вы напишете нам (Настройки → обратная связь
 или адрес в разделе «Контакт») или оставите e-mail в форме, на которую мы ведём ссылку, мы получим этот адрес и ваш текст.
 Мы используем его только чтобы ответить вам, никому не передаём и не используем для рекламы. Писать или нет — решаете вы;
 чтобы удалить ваши сообщения, напишите нам по контактному адресу.
-Дети. Keylit Piano не собирает персональные данные ни у кого, в том числе у детей, кроме адреса e-mail, который человек сам решил нам прислать (см. выше); анонимная статистика их не содержит.
+Дети. Приложение Keylit Piano не запрашивает у детей персональные данные. Если нам пишут по электронной почте, мы обрабатываем сообщение и адрес так, как описано выше.
 Условия. См. условия использования .
 Контакт. support@ait-labs.kz
 

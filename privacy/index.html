@@ -9,7 +9,52 @@
 <link rel="alternate" hreflang="en" href="https://keylitpiano.com/privacy/"><link rel="alternate" hreflang="x-default" href="https://keylitpiano.com/privacy/">
 <meta name="theme-color" content="#223bbc">
 <meta name="color-scheme" content="light dark">
-<meta name="apple-itunes-app" content="app-id=6834934271">
+<meta name="apple-itunes-app" content="app-id=6834934271, affiliate-data=pt=129803597&amp;ct=privacy&amp;mt=8">
+
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+(function() {
+const id = "G-HV0LTPHNYP";
+const manager = "GTM-T6BGD8BJ";
+const denied = { analytics_storage: 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' };
+gtag('consent', 'default', denied);
+let allowed = null;
+let loaded = false;
+window.keylitAnalyticsConsent = function(choice) {
+  if (typeof choice !== 'boolean' || choice === allowed) return;
+  allowed = choice;
+  window['ga-disable-' + id] = !allowed;
+  gtag('consent', 'update', { ...denied, analytics_storage: allowed ? 'granted' : 'denied' });
+  if (!allowed || loaded) return;
+  loaded = true;
+  if (manager) {
+    dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
+  } else {
+    gtag('js', new Date());
+    gtag('config', id);
+  }
+  const script = document.createElement('script');
+  script.async = true;
+  script.src = "https://www.googletagmanager.com/gtm.js?id=GTM-T6BGD8BJ";
+  document.head.appendChild(script);
+};
+document.addEventListener('click', function(event) {
+  if (!allowed) return;
+  const link = event.target.closest('a[href]');
+  if (!link) return;
+  const apple = link.hostname === 'apps.apple.com' && link.pathname.split('/').at(-1) === "id6834934271";
+  const play = link.hostname === 'play.google.com' && link.pathname === '/store/apps/details' &&
+    new URLSearchParams(link.search).get('id') === "app.keylit";
+  const store = apple ? 'app_store' : play ? 'google_play' : null;
+  if (!store) return;
+  const fields = {store: store, page_path: location.pathname};
+  if (manager) dataLayer.push({event: 'store_click', ...fields});
+  else gtag('event', 'store_click', {...fields, transport_type: 'beacon'});
+});
+})();
+</script>
+<link rel="stylesheet" href="/assets/css/consent.css?v=b6efd433">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Keylit Piano">
 <meta property="og:title" content="Keylit Piano — Privacy Policy">
@@ -83,13 +128,14 @@ count how many people reach each step. They are processed on our behalf by Telem
 which does not store IP addresses. You can switch this off at any time in Settings → «Anonymous statistics»; then
 nothing is sent. Uninstalling the app removes the identifier.</p>
 <p><b>Our website.</b> At launch the app downloads a small file from keylitpiano.com that names the oldest app version that may still run. When you open the library, it downloads the list of free songs from the same site. These requests carry no identifier, cookie or data about you. The site is hosted by GitHub Pages, which receives your IP address like any website does.</p>
+<p><b>Website measurement.</b> If you allow Google Analytics, Google receives information about your browser and device, visited pages, and clicks to our store listings. Google Analytics stores cookies. Advertising features are disabled. The site saves your choices in your browser. To change or withdraw consent, open Privacy choices at the bottom of any page.</p>
 <p><b>Purchases.</b> In-app purchases are handled by the Apple App Store or Google Play under their own privacy policies.
 Keylit Piano receives only the purchase status, never your payment details.</p>
 <p><b>E-mail.</b> Keylit Piano does not ask for or read your e-mail address. If you write to us (Settings → feedback, or the contact
 address below) or leave an e-mail address in a form we link to, we receive that address and what you wrote. We use it only to
 reply to you, do not share it with anyone and do not use it for advertising. You decide whether to write; to have your messages
 deleted, ask us at the contact address.</p>
-<p><b>Children.</b> Keylit Piano collects no personal data from anyone, including children, except an e-mail address that a person chooses to send us as described above; the anonymous statistics contain none.</p>
+<p><b>Children.</b> The Keylit Piano app does not ask children for personal information. If someone contacts us by e-mail, we handle the message and address as described above.</p>
 <p><b>Terms.</b> See the <a href="/terms/">terms of use</a>.</p>
 <p><b>Contact.</b> support@ait-labs.kz</p>
 
@@ -122,13 +168,14 @@ deleted, ask us at the contact address.</p>
 поручению TelemetryDeck (TelemetryDeck GmbH, Германия); IP-адреса он не хранит. Отключить можно в любой момент: Настройки →
 «Анонимная статистика», тогда ничего не отправляется. Удаление приложения удаляет идентификатор.</p>
 <p><b>Наш сайт.</b> При запуске приложение скачивает с keylitpiano.com небольшой файл с самой старой версией приложения, которая ещё может работать. Когда вы открываете библиотеку, оно скачивает с того же сайта список бесплатных песен. Эти запросы не содержат идентификатора, cookie или данных о вас. Сайт размещён на GitHub Pages, который, как любой сайт, получает ваш IP-адрес.</p>
+<p><b>Статистика сайта.</b> Если вы разрешите Google Analytics, Google получит данные о вашем устройстве и браузере, посещённых страницах и переходах в магазины. Google Analytics сохраняет cookie. Рекламные функции отключены. Сайт хранит ваш выбор в браузере. Изменить или отозвать согласие можно через «Настройки конфиденциальности» внизу любой страницы.</p>
 <p><b>Покупки.</b> Покупки в приложении обрабатывают Apple App Store или Google Play по своим политикам конфиденциальности.
 Keylit Piano получает только статус покупки, но не платёжные данные.</p>
 <p><b>Электронная почта.</b> Keylit Piano не запрашивает и не читает ваш адрес e-mail. Если вы напишете нам (Настройки → обратная связь
 или адрес в разделе «Контакт») или оставите e-mail в форме, на которую мы ведём ссылку, мы получим этот адрес и ваш текст.
 Мы используем его только чтобы ответить вам, никому не передаём и не используем для рекламы. Писать или нет — решаете вы;
 чтобы удалить ваши сообщения, напишите нам по контактному адресу.</p>
-<p><b>Дети.</b> Keylit Piano не собирает персональные данные ни у кого, в том числе у детей, кроме адреса e-mail, который человек сам решил нам прислать (см. выше); анонимная статистика их не содержит.</p>
+<p><b>Дети.</b> Приложение Keylit Piano не запрашивает у детей персональные данные. Если нам пишут по электронной почте, мы обрабатываем сообщение и адрес так, как описано выше.</p>
 <p><b>Условия.</b> См. <a href="/terms/">условия использования</a>.</p>
 <p><b>Контакт.</b> support@ait-labs.kz</p>
 </div>
@@ -142,13 +189,27 @@ Keylit Piano получает только статус покупки, но н�
       <a href="/piano-chords/">Piano chords</a><a href="/#how">How it works</a><a href="/simply-piano-alternative/">Compare</a><a href="/piano-apps-compared/">All apps compared</a><a href="/piano-app-no-subscription/">No subscription</a><a href="/faq/">FAQ</a>
       <a href="/whats-new/">What’s new</a>
       <a href="/privacy/">Privacy</a>
-      <a href="https://apps.apple.com/app/id6834934271" rel="noopener">App Store</a><a href="https://play.google.com/store/apps/details?id=app.keylit" rel="noopener">Google Play</a>
+      <button type="button" class="consent-open" aria-haspopup="dialog" data-consent-open hidden>Privacy choices</button>
+      <a href="https://apps.apple.com/app/id6834934271?pt=129803597&amp;ct=privacy&amp;mt=8" rel="noopener">App Store</a><a href="https://play.google.com/store/apps/details?id=app.keylit&amp;referrer=utm_source%3Dsite%26utm_medium%3Dseo%26utm_campaign%3Dprivacy" rel="noopener">Google Play</a>
       <a href="https://www.instagram.com/keylit_piano/" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@keylit_piano" rel="noopener">TikTok</a><a href="https://www.threads.net/@keylit_piano" rel="noopener">Threads</a><a href="https://x.com/keylit_piano" rel="noopener">X</a><a href="https://www.facebook.com/profile.php?id=61597333148006" rel="noopener">Facebook</a><a href="https://www.linkedin.com/company/keylit-piano/" rel="noopener">LinkedIn</a>
     </nav>
     <nav class="foot__langs" aria-label="Language"><a href="/" lang="en">English</a><a href="/de/" lang="de">Deutsch</a><a href="/es/" lang="es">Español</a><a href="/fr/" lang="fr">Français</a><a href="/ja/" lang="ja">日本語</a><a href="/ko/" lang="ko">한국어</a><a href="/pt-br/" lang="pt-BR">Português (Brasil)</a><a href="/ru/" lang="ru">Русский</a><a href="/kk/" lang="kk">Қазақша</a></nav>
-    <p class="foot__meta">@keylit_piano · Updated <time datetime="2026-12-13">2026-12-13</time> · No cookies, no trackers.</p>
+    <p class="foot__meta">@keylit_piano · Updated <time datetime="2026-12-13">2026-12-13</time></p>
   </div>
 </footer>
+<dialog id="site-consent" aria-labelledby="consent-title" aria-describedby="consent-description" data-consent-prompt="false" data-clarity-id="" data-clarity-mask="true">
+  <h2 id="consent-title">Privacy choices</h2>
+  <p id="consent-description">Choose which optional tools Keylit Piano may use on this site.</p>
+  <form>
+    <label><input type="checkbox" name="analytics"> Google Analytics · page visits and store clicks</label>
+    
+    <a href="/privacy/">Privacy policy</a>
+    <div class="consent-actions">
+      <button type="button" data-consent-reject>Reject optional tools</button>
+      <button type="submit">Save choices</button>
+    </div>
+  </form>
+</dialog><script src="/assets/js/consent.js?v=d9bc65a7" defer></script>
 <script src="/assets/js/site.js?v=33c06b52" defer></script>
 
 
