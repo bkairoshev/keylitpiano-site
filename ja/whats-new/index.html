@@ -21,22 +21,29 @@ const denied = { analytics_storage: 'denied', ad_storage: 'denied', ad_user_data
 gtag('consent', 'default', denied);
 let allowed = null;
 let loaded = false;
+let direct = !manager;
 window.keylitAnalyticsConsent = function(choice) {
-  if (typeof choice !== 'boolean' || choice === allowed) return;
+  const limited = true && choice === 'limited';
+  if ((!limited && typeof choice !== 'boolean') || choice === allowed) return;
   allowed = choice;
   window['ga-disable-' + id] = !allowed;
-  gtag('consent', 'update', { ...denied, analytics_storage: allowed ? 'granted' : 'denied' });
+  gtag('consent', 'update', { ...denied, analytics_storage: allowed === true ? 'granted' : 'denied' });
   if (!allowed || loaded) return;
   loaded = true;
-  if (manager) {
+  direct = limited || !manager;
+  if (!direct) {
     dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
   } else {
     gtag('js', new Date());
-    gtag('config', id);
+    if (limited) {
+      gtag('config', id, {allow_google_signals: false, allow_ad_personalization_signals: false,
+        page_location: location.origin + location.pathname, page_referrer: ''});
+    } else gtag('config', id);
   }
   const script = document.createElement('script');
   script.async = true;
-  script.src = "https://www.googletagmanager.com/gtm.js?id=GTM-T6BGD8BJ";
+  script.src = direct ? "https://www.googletagmanager.com/gtag/js?id=G-HV0LTPHNYP"
+    : "https://www.googletagmanager.com/gtm.js?id=GTM-T6BGD8BJ";
   document.head.appendChild(script);
 };
 document.addEventListener('click', function(event) {
@@ -49,7 +56,7 @@ document.addEventListener('click', function(event) {
   const store = apple ? 'app_store' : play ? 'google_play' : null;
   if (!store) return;
   const fields = {store: store, page_path: location.pathname};
-  if (manager) dataLayer.push({event: 'store_click', ...fields});
+  if (!direct) dataLayer.push({event: 'store_click', ...fields});
   else gtag('event', 'store_click', {...fields, transport_type: 'beacon'});
 });
 })();
@@ -148,7 +155,7 @@ document.addEventListener('click', function(event) {
     <p class="foot__meta">@keylit_piano · 更新 <time datetime="2026-12-13">2026-12-13</time></p>
   </div>
 </footer>
-<dialog id="site-consent" aria-labelledby="consent-title" aria-describedby="consent-description" data-consent-prompt="true" data-clarity-id="zwt4eqac8r" data-clarity-mask="true">
+<dialog id="site-consent" aria-labelledby="consent-title" aria-describedby="consent-description" data-consent-prompt="false" data-measurement="limited" data-clarity-id="zwt4eqac8r" data-clarity-mask="true">
   <h2 id="consent-title">プライバシー設定</h2>
   <p id="consent-description">Keylit Piano のウェブサイトで使用を許可するツールを選択してください。</p>
   <form>
@@ -160,7 +167,7 @@ document.addEventListener('click', function(event) {
       <button type="submit">選択を保存</button>
     </div>
   </form>
-</dialog><script src="/assets/js/consent.js?v=d9bc65a7" defer></script>
+</dialog><script src="/assets/js/consent.js?v=8a59c2bf" defer></script>
 <script src="/assets/js/site.js?v=33c06b52" defer></script>
 
 
